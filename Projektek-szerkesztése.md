@@ -6,7 +6,6 @@ Az oldal tartalma a projekt leírása, ez tartalmazhat tetszőleges formázást.
 - `title`: a projekt neve
 - `preview`: a gyűjtőoldalon megjelenő kép a projekthez
 - `introduction`: a projekt rövid leírása, ami a gyűjtőoldalon jelenik meg
-- `complete`: igaz/hamis, befejezett-e a projekt
 - `leader`: a projektvezető felhasználóneve
 - `members`: lista, ami a projekttagok felhasználóneveit tartalmazza
 - `status`:
